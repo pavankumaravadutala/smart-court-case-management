@@ -1,0 +1,1 @@
+20 fictional sample PDF case files for local testing. These are synthetic scenarios, not real cases or legal advice. Upload them one by one through the app.
